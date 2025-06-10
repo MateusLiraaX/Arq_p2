@@ -1,0 +1,14 @@
+@url = https://animated-sniffle-qrgr9q76rpgh9x9x-8080.app.github.dev/
+
+GET {{url}}/usuario
+
+###
+
+POST {{url}}/usuario
+Content-Type: application/json
+
+{
+  "nome": "João",
+  "email": "joao@email.com",
+  "senha": "123456"
+}
