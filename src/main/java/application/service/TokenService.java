@@ -43,7 +43,7 @@ public class TokenService {
                 .verify(token)
                 .getSubject();
         } catch (JWTVerificationException exception) {
-            throw new RuntimeException("Token inválido.");
+            throw new RuntimeException("o Token é inválido.");
         }
     }
 }

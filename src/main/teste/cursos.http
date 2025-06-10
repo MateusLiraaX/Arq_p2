@@ -4,9 +4,9 @@ POST {{url}}/cursos
 Content-Type: application/json
 
 {
-  "nome": "Java",
-  "descricao": "Curso de Java com Spring Boot",
-  "cargaHoraria": 40,
+  "nome": "API",
+  "descricao": "Curso Arquitetura de Api",
+  "cargaHoraria": 80,
   "modulos": [],
   "alunos": []
 }

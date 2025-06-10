@@ -4,6 +4,6 @@ POST {{url}}/auth
 Content-Type: application/json
 
 {
-  "email": "joao@email.com",
-  "senha": "123456"
+  "email": "joao@gmail.com",
+  "senha": "1234"
 }

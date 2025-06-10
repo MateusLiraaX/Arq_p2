@@ -9,6 +9,6 @@ Content-Type: application/json
 
 {
   "nome": "João",
-  "email": "joao@email.com",
-  "senha": "123456"
+  "email": "joao@gmail.com",
+  "senha": "1234"
 }
